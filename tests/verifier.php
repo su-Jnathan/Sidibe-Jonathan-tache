@@ -5,3 +5,7 @@ $js = file_get_contents(__DIR__ . '/../script.js');
 if ($html === false || $css === false || $js === false) {
     exit(1);
 }
+if (strpos($html, 'id="btn-ajouter"') === false) exit(1);
+if (strpos($js, 'ajouterTache') === false) exit(1);
+echo "OK : structure et scripts verifies.\n";
+exit(0);
