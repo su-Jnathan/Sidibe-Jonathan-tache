@@ -1,0 +1,7 @@
+name: CI Liste de taches
+on: [push, pull_request]
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
